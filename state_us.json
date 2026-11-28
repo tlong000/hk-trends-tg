@@ -1,8 +1,5 @@
 {
   "pushed": {
-    "john tuggle": "2026-11-26T20:03:59.820222+00:00",
-    "jared goff": "2026-11-26T20:04:04.152353+00:00",
-    "super bowl halftime show 2027": "2026-11-26T20:04:12.442319+00:00",
     "d'andre swift": "2026-11-26T20:14:26.777964+00:00",
     "h&m": "2026-11-26T20:14:33.027848+00:00",
     "chicago": "2026-11-26T20:14:44.700550+00:00",
@@ -228,12 +225,15 @@
     "florida–florida state football rivalry": "2026-11-28T19:43:50.765018+00:00",
     "georgia tech vs georgia": "2026-11-28T19:54:02.666193+00:00",
     "la tech vs ga southern": "2026-11-28T19:54:12.877298+00:00",
-    "kyle whittingham": "2026-11-28T19:54:47.468449+00:00"
+    "kyle whittingham": "2026-11-28T19:54:47.468449+00:00",
+    "psg vs lorient": "2026-11-28T20:05:01.205868+00:00",
+    "duke vs wake forest": "2026-11-28T20:05:10.611693+00:00",
+    "the game football": "2026-11-28T20:05:20.510088+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 55,
-  "last_run": "2026-11-28T19:54:48.469343+00:00",
+  "pushed_today": 58,
+  "last_run": "2026-11-28T20:05:21.510931+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
