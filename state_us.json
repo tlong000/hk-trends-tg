@@ -1,7 +1,5 @@
 {
   "pushed": {
-    "crystal palace - real sociedad": "2026-11-26T21:07:06.778294+00:00",
-    "superbowl 2027": "2026-11-26T21:07:21.003162+00:00",
     "rome odunze": "2026-11-26T21:17:36.477452+00:00",
     "conference league": "2026-11-26T21:17:52.508440+00:00",
     "ugg": "2026-11-26T21:28:09.314630+00:00",
@@ -231,12 +229,14 @@
     "harvard vs monmouth": "2026-11-28T20:47:58.872448+00:00",
     "psg - lorient": "2026-11-28T20:58:17.161087+00:00",
     "inter vs genoa": "2026-11-28T20:58:31.236103+00:00",
-    "ohio state college football standings": "2026-11-28T20:58:35.722811+00:00"
+    "ohio state college football standings": "2026-11-28T20:58:35.722811+00:00",
+    "la earthquake": "2026-11-28T21:08:48.964454+00:00",
+    "real madrid vs": "2026-11-28T21:08:54.011341+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 73,
-  "last_run": "2026-11-28T20:58:36.723621+00:00",
+  "pushed_today": 75,
+  "last_run": "2026-11-28T21:08:55.012072+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
