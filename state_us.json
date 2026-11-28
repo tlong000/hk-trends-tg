@@ -1,14 +1,5 @@
 {
   "pushed": {
-    "michael giles and andy taylor": "2026-11-26T16:45:07.376018+00:00",
-    "feliz dia de accion de gracias": "2026-11-26T16:45:18.290769+00:00",
-    "cvs": "2026-11-26T16:45:27.408499+00:00",
-    "savannah guthrie": "2026-11-26T16:55:51.493076+00:00",
-    "tornado warning": "2026-11-26T16:55:59.945096+00:00",
-    "college football today": "2026-11-26T16:56:18.152270+00:00",
-    "green bay packers statement martha ford": "2026-11-26T17:06:33.230045+00:00",
-    "public": "2026-11-26T17:06:49.680775+00:00",
-    "tornado warning virginia beach": "2026-11-26T17:27:06.400272+00:00",
     "nba games today": "2026-11-26T17:37:19.826377+00:00",
     "cbs": "2026-11-26T17:37:23.748888+00:00",
     "bge outage map": "2026-11-26T17:47:35.593779+00:00",
@@ -225,12 +216,15 @@
     "pittsburgh steelers aaron rodgers": "2026-11-28T12:07:27.695218+00:00",
     "target hours today": "2026-11-28T12:07:33.221244+00:00",
     "what time does the macy's parade start": "2026-11-28T12:28:01.377350+00:00",
-    "college football playoff": "2026-11-28T12:48:36.192761+00:00"
+    "college football playoff": "2026-11-28T12:48:36.192761+00:00",
+    "man utd vs brentford": "2026-11-28T17:29:05.114212+00:00",
+    "notre dame vs syracuse": "2026-11-28T17:29:21.607291+00:00",
+    "boston college vs miami fl": "2026-11-28T17:29:38.241333+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 15,
-  "last_run": "2026-11-28T12:58:40.991083+00:00",
+  "pushed_today": 18,
+  "last_run": "2026-11-28T17:29:39.242150+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
