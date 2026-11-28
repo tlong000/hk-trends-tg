@@ -244,12 +244,15 @@
     "purdue vs indiana": "2026-11-28T23:36:42.705871+00:00",
     "nets vs hornets": "2026-11-28T23:47:03.077748+00:00",
     "tulane vs south florida": "2026-11-28T23:47:08.293148+00:00",
-    "smu vs stanford": "2026-11-28T23:47:16.767172+00:00"
+    "smu vs stanford": "2026-11-28T23:47:16.767172+00:00",
+    "clemson football": "2026-11-28T23:57:31.397567+00:00",
+    "washington vs oregon": "2026-11-28T23:57:38.639566+00:00",
+    "lightning vs panthers": "2026-11-28T23:57:44.953866+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 102,
-  "last_run": "2026-11-28T23:47:17.768179+00:00",
+  "pushed_today": 105,
+  "last_run": "2026-11-28T23:57:45.955087+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
