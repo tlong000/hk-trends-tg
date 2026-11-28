@@ -241,12 +241,15 @@
     "alex vesia": "2026-11-28T22:53:42.293237+00:00",
     "kansas vs oklahoma st": "2026-11-28T23:36:24.804202+00:00",
     "boise state vs co state": "2026-11-28T23:36:33.980622+00:00",
-    "purdue vs indiana": "2026-11-28T23:36:42.705871+00:00"
+    "purdue vs indiana": "2026-11-28T23:36:42.705871+00:00",
+    "nets vs hornets": "2026-11-28T23:47:03.077748+00:00",
+    "tulane vs south florida": "2026-11-28T23:47:08.293148+00:00",
+    "smu vs stanford": "2026-11-28T23:47:16.767172+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 99,
-  "last_run": "2026-11-28T23:36:43.707602+00:00",
+  "pushed_today": 102,
+  "last_run": "2026-11-28T23:47:17.768179+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
