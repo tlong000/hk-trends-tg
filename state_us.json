@@ -269,12 +269,14 @@
     "coaches poll college football": "2026-11-29T18:55:06.137498+00:00",
     "vikings": "2026-11-29T19:15:20.845185+00:00",
     "flood watch": "2026-11-29T19:15:30.092753+00:00",
-    "tee higgins injury": "2026-11-29T19:15:35.167310+00:00"
+    "tee higgins injury": "2026-11-29T19:15:35.167310+00:00",
+    "roma vs monza": "2026-11-29T19:25:49.226084+00:00",
+    "ameer abdullah": "2026-11-29T19:25:57.613699+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-29",
-  "pushed_today": 43,
-  "last_run": "2026-11-29T19:15:36.168081+00:00",
+  "pushed_today": 45,
+  "last_run": "2026-11-29T19:25:58.614547+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
