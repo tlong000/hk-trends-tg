@@ -265,12 +265,15 @@
     "tristan smith clemson": "2026-11-29T00:50:16.443868+00:00",
     "pacers vs bulls": "2026-11-29T01:00:28.973478+00:00",
     "atlas - toluca": "2026-11-29T01:00:37.163129+00:00",
-    "san diego st vs washington st": "2026-11-29T01:00:47.831185+00:00"
+    "san diego st vs washington st": "2026-11-29T01:00:47.831185+00:00",
+    "76ers vs rockets": "2026-11-29T01:11:38.532158+00:00",
+    "ucla college football standings": "2026-11-29T01:11:50.947642+00:00",
+    "jmu football": "2026-11-29T01:12:00.842603+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 123,
-  "last_run": "2026-11-29T01:00:48.832188+00:00",
+  "pushed_today": 126,
+  "last_run": "2026-11-29T01:12:01.843507+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
