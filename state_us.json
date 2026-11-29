@@ -253,12 +253,15 @@
     "utep vs northern il": "2026-11-29T00:08:19.062642+00:00",
     "andrej karpathy": "2026-11-29T00:18:30.461630+00:00",
     "ty dieffenbach": "2026-11-29T00:18:40.742493+00:00",
-    "adrian morejon": "2026-11-29T00:18:45.527763+00:00"
+    "adrian morejon": "2026-11-29T00:18:45.527763+00:00",
+    "alexa bliss": "2026-11-29T00:28:54.370315+00:00",
+    "clemson game": "2026-11-29T00:29:03.036653+00:00",
+    "maple leafs vs penguins": "2026-11-29T00:29:07.702676+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-28",
-  "pushed_today": 111,
-  "last_run": "2026-11-29T00:18:46.529065+00:00",
+  "pushed_today": 114,
+  "last_run": "2026-11-29T00:29:08.703868+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
