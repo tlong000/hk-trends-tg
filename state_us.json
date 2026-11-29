@@ -258,12 +258,13 @@
     "wwe survivor series wargames": "2026-11-29T07:18:14.195727+00:00",
     "oilers vs kraken": "2026-11-29T07:28:24.510131+00:00",
     "mark henry": "2026-11-29T07:28:34.333111+00:00",
-    "fidelity bank collapse": "2026-11-29T07:28:41.138643+00:00"
+    "fidelity bank collapse": "2026-11-29T07:28:41.138643+00:00",
+    "conference championship games": "2026-11-29T07:38:55.310309+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-29",
-  "pushed_today": 11,
-  "last_run": "2026-11-29T07:28:42.139225+00:00",
+  "pushed_today": 12,
+  "last_run": "2026-11-29T07:38:56.310893+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
