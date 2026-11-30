@@ -1,11 +1,5 @@
 {
   "pushed": {
-    "texas college football standings": "2026-11-28T07:33:20.267727+00:00",
-    "pelicans vs clippers": "2026-11-28T07:33:31.778863+00:00",
-    "wichita state vs kentucky": "2026-11-28T07:33:40.214721+00:00",
-    "nba cup brackets": "2026-11-28T07:43:48.463127+00:00",
-    "hiromi itoh": "2026-11-28T07:43:51.989626+00:00",
-    "jeff traylor": "2026-11-28T07:54:17.864385+00:00",
     "chatgpt": "2026-11-28T10:16:01.462074+00:00",
     "winter storm warning": "2026-11-28T11:06:28.744358+00:00",
     "what time does target open today": "2026-11-28T11:06:32.902926+00:00",
@@ -324,12 +318,15 @@
     "raider game": "2026-11-30T05:12:44.685625+00:00",
     "nfl wild card standings": "2026-11-30T05:12:51.185496+00:00",
     "california": "2026-11-30T05:23:00.387920+00:00",
-    "qantas": "2026-11-30T05:23:06.436744+00:00"
+    "qantas": "2026-11-30T05:23:06.436744+00:00",
+    "los angeles weather": "2026-11-30T07:56:20.038430+00:00",
+    "womens volleyball tournament": "2026-11-30T07:56:39.795590+00:00",
+    "shane steichen": "2026-11-30T07:56:45.899872+00:00"
   },
   "paused": false,
   "pushed_date": "2026-11-30",
-  "pushed_today": 8,
-  "last_run": "2026-11-30T05:23:07.437562+00:00",
+  "pushed_today": 11,
+  "last_run": "2026-11-30T07:56:46.900739+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
