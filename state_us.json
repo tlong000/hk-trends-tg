@@ -1,8 +1,5 @@
 {
   "pushed": {
-    "deportivo vs barcelona": "2026-11-29T17:40:44.597775+00:00",
-    "falcons vs vikings": "2026-11-29T17:40:50.343243+00:00",
-    "ravens vs texans": "2026-11-29T17:41:00.666977+00:00",
     "deportivo - barcelona": "2026-11-29T17:51:18.735497+00:00",
     "giants vs colts": "2026-11-29T17:51:34.866819+00:00",
     "saints vs bengals": "2026-11-29T17:51:41.329689+00:00",
@@ -218,7 +215,7 @@
   "paused": false,
   "pushed_date": "2026-12-01",
   "pushed_today": 9,
-  "last_run": "2026-12-01T17:34:22.903429+00:00",
+  "last_run": "2026-12-01T17:44:27.640086+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
