@@ -207,12 +207,14 @@
     "jalen coker": "2026-12-01T03:42:20.901899+00:00",
     "new $2000 charitable tax deduction 2026": "2026-12-01T15:52:07.218833+00:00",
     "anthony ellis philadelphia marathon collapse": "2026-12-01T15:52:16.724779+00:00",
-    "joe buck troy aikman": "2026-12-01T15:52:22.829250+00:00"
+    "joe buck troy aikman": "2026-12-01T15:52:22.829250+00:00",
+    "chuck schumer": "2026-12-01T16:12:52.364412+00:00",
+    "philadelphia marathon": "2026-12-01T16:13:01.123284+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-01",
-  "pushed_today": 3,
-  "last_run": "2026-12-01T16:02:28.631775+00:00",
+  "pushed_today": 5,
+  "last_run": "2026-12-01T16:13:02.124026+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
