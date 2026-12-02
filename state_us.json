@@ -86,12 +86,15 @@
     "newcastle vs man utd": "2026-12-02T19:58:27.820752+00:00",
     "barcelona - atlético madrid": "2026-12-02T20:08:38.679046+00:00",
     "brentford vs arsenal": "2026-12-02T20:08:43.118980+00:00",
-    "ford carbon monoxide vehicle recall": "2026-12-02T20:19:02.208176+00:00"
+    "ford carbon monoxide vehicle recall": "2026-12-02T20:19:02.208176+00:00",
+    "real sociedad vs real madrid standings": "2026-12-02T20:29:15.145261+00:00",
+    "la liga": "2026-12-02T20:29:26.039375+00:00",
+    "landman season 3 production delay": "2026-12-02T20:29:29.384781+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-02",
-  "pushed_today": 21,
-  "last_run": "2026-12-02T20:19:03.208832+00:00",
+  "pushed_today": 24,
+  "last_run": "2026-12-02T20:29:30.385497+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
