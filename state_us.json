@@ -82,12 +82,13 @@
     "find my audio twin": "2026-12-02T19:07:07.196234+00:00",
     "liverpool vs sunderland": "2026-12-02T19:27:24.306186+00:00",
     "chelsea vs palace": "2026-12-02T19:27:57.231612+00:00",
-    "leverkusen vs rb leipzig": "2026-12-02T19:28:02.075394+00:00"
+    "leverkusen vs rb leipzig": "2026-12-02T19:28:02.075394+00:00",
+    "newcastle vs man utd": "2026-12-02T19:58:27.820752+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-02",
-  "pushed_today": 17,
-  "last_run": "2026-12-02T19:48:12.696811+00:00",
+  "pushed_today": 18,
+  "last_run": "2026-12-02T19:58:28.821474+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
