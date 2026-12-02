@@ -75,12 +75,14 @@
     "ford recalls": "2026-12-02T16:34:28.492057+00:00",
     "barnegat police officer shot": "2026-12-02T16:54:41.296252+00:00",
     "247 sports": "2026-12-02T17:15:05.043461+00:00",
-    "real sociedad vs real madrid": "2026-12-02T17:35:26.610141+00:00"
+    "real sociedad vs real madrid": "2026-12-02T17:35:26.610141+00:00",
+    "real sociedad - real madrid": "2026-12-02T17:45:43.551014+00:00",
+    "dan houser": "2026-12-02T17:46:08.530490+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-02",
-  "pushed_today": 10,
-  "last_run": "2026-12-02T17:35:27.610946+00:00",
+  "pushed_today": 12,
+  "last_run": "2026-12-02T17:46:09.531183+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
