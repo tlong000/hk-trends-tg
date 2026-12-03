@@ -1,6 +1,5 @@
 {
   "pushed": {
-    "kyle kennedy": "2026-12-01T18:04:42.652444+00:00",
     "clarence thomas": "2026-12-01T19:05:30.266857+00:00",
     "kirby and the world beyond": "2026-12-01T19:25:55.901335+00:00",
     "bayern vs hertha": "2026-12-01T19:36:07.621728+00:00",
@@ -36,12 +35,13 @@
     "swiss glacier human remains unidentified": "2026-12-03T17:13:29.673436+00:00",
     "alice huang": "2026-12-03T17:13:59.494479+00:00",
     "new jersey port blocks russian fuel": "2026-12-03T17:14:14.052397+00:00",
-    "jensen huang testimony": "2026-12-03T17:24:36.041218+00:00"
+    "jensen huang testimony": "2026-12-03T17:24:36.041218+00:00",
+    "janai norman": "2026-12-03T18:05:05.860865+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-03",
-  "pushed_today": 4,
-  "last_run": "2026-12-03T17:54:52.818530+00:00",
+  "pushed_today": 5,
+  "last_run": "2026-12-03T18:05:06.861825+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
