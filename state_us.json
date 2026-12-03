@@ -1,6 +1,5 @@
 {
   "pushed": {
-    "michael caine death": "2026-12-01T17:23:51.641477+00:00",
     "michael caine": "2026-12-01T17:34:10.723425+00:00",
     "star wars: the mandalorian and grogu": "2026-12-01T17:34:21.902545+00:00",
     "kyle kennedy": "2026-12-01T18:04:42.652444+00:00",
@@ -38,12 +37,13 @@
     "landman season 3 production delay": "2026-12-02T20:29:29.384781+00:00",
     "swiss glacier human remains unidentified": "2026-12-03T17:13:29.673436+00:00",
     "alice huang": "2026-12-03T17:13:59.494479+00:00",
-    "new jersey port blocks russian fuel": "2026-12-03T17:14:14.052397+00:00"
+    "new jersey port blocks russian fuel": "2026-12-03T17:14:14.052397+00:00",
+    "jensen huang testimony": "2026-12-03T17:24:36.041218+00:00"
   },
   "paused": false,
   "pushed_date": "2026-12-03",
-  "pushed_today": 3,
-  "last_run": "2026-12-03T17:14:15.053460+00:00",
+  "pushed_today": 4,
+  "last_run": "2026-12-03T17:24:37.042205+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
