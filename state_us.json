@@ -1,16 +1,9 @@
 {
-  "pushed": {
-    "swiss glacier human remains unidentified": "2026-12-03T17:13:29.673436+00:00",
-    "alice huang": "2026-12-03T17:13:59.494479+00:00",
-    "new jersey port blocks russian fuel": "2026-12-03T17:14:14.052397+00:00",
-    "jensen huang testimony": "2026-12-03T17:24:36.041218+00:00",
-    "janai norman": "2026-12-03T18:05:05.860865+00:00",
-    "doug christie": "2026-12-03T18:25:27.310208+00:00"
-  },
+  "pushed": {},
   "paused": false,
   "pushed_date": "2026-12-05",
   "pushed_today": 0,
-  "last_run": "2026-12-05T17:09:06.908608+00:00",
+  "last_run": "2026-12-05T20:19:13.523015+00:00",
   "last_result": "ok",
   "tg_offset": 241829771
 }
